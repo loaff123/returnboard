@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReturnBoard · Double round robin</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<div class="brand">
+<svg viewBox="0 0 42 44" width="39" height="42" aria-hidden="true">
+<path fill="currentColor" d="M8 35q0-8 11-14l-6 1-5 6-6-4 4-9 7-7-1-6 9 4C35 5 41 19 35 35Zm-2 2h31v5H6z"/>
+<path d="M21 11q13 3 8 20" fill="none" stroke="#f4d3b3" stroke-width="2"/>
+<circle cx="13" cy="15" r="2" fill="#f4d3b3"/>
+</svg>ReturnBoard
+</div>
+<button id="lang" lang="zh-Hans">简体中文</button>
+</div>
+</header>
+<main class="wrap">
+<div class="intro">
+<div><p class="kicker" data-i="topic"></p><h1 data-i="title"></h1></div>
+<div class="example"><label for="demo" data-i="example"></label>
+<select id="demo"><option value="club" data-i="club"></option><option value="mirror" data-i="mirror"></option><option value="relaxed" data-i="relaxed"></option><option value="swap" data-i="swap"></option><option value="conflict" data-i="conflict"></option></select>
+</div>
+</div>
+<form id="editor" class="box" novalidate>
+<div class="fields">
+<div><label for="n" data-i="players"></label><select id="n"></select></div>
+<div><label for="gap" data-i="gap"></label><input type="number" min="1" step="1" id="gap" aria-describedby="guide"></div>
+<div><label for="first" data-i="first"></label><input id="first" autocomplete="off" spellcheck="false" maxlength="100" aria-describedby="guide"></div>
+<div><label for="pins" data-i="pins"></label><input id="pins" autocomplete="off" spellcheck="false" maxlength="100" aria-describedby="guide"></div>
+<button class="primary" id="run" data-i="run"></button><button type="button" id="reset" data-i="reset"></button>
+</div>
+<p id="guide"></p>
+<p role="status" id="status" hidden></p>
+<p role="alert" id="error" hidden></p>
+</form>
+<section id="conflict" role="alert" hidden>
+<h2 data-i="unsolved"></h2><p id="reason"></p>
+<button id="clear" data-i="clear"></button></section>
+<div id="results">
+<div class="workspace">
+<section class="report">
+<div class="summary">
+<div class="row"><h2 data-i="result"></h2><span id="badge"></span></div>
+<dl>
+<div><dt data-i="triples"></dt><dd id="triples"></dd></div>
+<div><dt data-i="breaks"></dt><dd id="breaks"></dd></div>
+<div><dt data-i="ties"></dt><dd id="count"></dd></div>
+</dl>
+<div class="plan"><span data-i="order"></span><strong id="order"></strong></div>
+<p id="baseline"></p>
+</div>
+<div class="patterns">
+<h2 data-i="colors"></h2>
+<p id="colorKey" data-i="colorKey"></p>
+<div class="scroll" tabindex="0" role="region" aria-labelledby="colorKey">
+<table id="colors"></table>
+</div>
+</div>
+</section>
+<section class="box explorer">
+<h2 data-i="whatif"></h2>
+<p id="tip" data-i="tip"></p>
+<div id="plot"><table id="matrix"></table></div>
+<ul class="key"><li data-i="optimal"></li><li data-i="trade"></li><li data-i="impossible"></li><li data-i="fixed"></li></ul>
+<div class="selection"><div><h3 id="pick"></h3><p id="match"></p><p id="effect" aria-live="polite"></p></div>
+<button id="toggle"></button></div>
+</section>
+</div>
+<section class="box calendar">
+<div class="row"><div><h2 data-i="draw"></h2><p data-i="table"></p></div>
+<div class="downloads"><button id="csv" data-i="csv"></button><button id="download" data-i="download"></button></div>
+</div>
+<div class="scroll" tabindex="0" role="region" aria-label="Pairings" id="sheet"><table id="board"></table></div>
+</section>
+</div>
+<section class="guide">
+<h2 data-i="how"></h2>
+<p data-i="model"></p><p data-i="limit"></p>
+</section>
+</main>
+<footer class="wrap"><span data-i="local"></span><div><a href="https://handbook.fide.com/chapter/C05Annex1" data-i="source"></a> · <a href="./LICENSE" download data-i="license"></a></div></footer>
+</body>
+</html>

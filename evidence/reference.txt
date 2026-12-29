@@ -1,0 +1,2 @@
+HTML 371 oriented pairs. Differences (field, round, printed, generated) []
+PDF 371 oriented pairs. Differences (field, round, printed, generated) [(16, 6, [[13, 8]], [[13, 9]])]
