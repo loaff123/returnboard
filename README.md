@@ -1,5 +1,7 @@
 # ReturnBoard
 
+[Plan a return leg · 在线排程](https://loaff123.github.io/returnboard/)
+
 Ten players, nine rounds each way. The club needs the return of block 7 in slot 5. A rematch must be at least five rounds after the first meeting. Of 9,600 legal return orders, seven avoid three consecutive games of the same colour and achieve the lowest remaining break count.
 
 ReturnBoard lets a tournament organiser test **every additional date lock** before committing to one. The opponent groups stay together. Both players switch colours in their return game. Everything runs on your device.
